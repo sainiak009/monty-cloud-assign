@@ -1,0 +1,8 @@
+boto3
+pytest
+pytest-mock
+requests
+requests-toolbelt
+python-multipart
+fastapi
+uvicorn
